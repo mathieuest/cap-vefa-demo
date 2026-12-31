@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:"/cap-vefa-demo/_next/static/chunks/20k205h4pyqlk.js"
+3:I[74490,["$2"],"DemoBridge"]
+4:I[13569,["$2"],"default"]
+5:I[42661,["$2"],"default"]
+e:"/cap-vefa-demo/_next/static/chunks/0ahxdt7y7fp4r.js"
+f:I[64584,["$2","$e"],""]
+10:"MobileNavigation"
+11:I[49731,["$2","$e"],"$10"]
+12:I[86519,["$2","$e"],"DemoSignInForm"]
+19:"ViewportBoundary"
+1a:I[12568,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[12568,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[91009,["$2"],"IconMark"]
+:HL["/cap-vefa-demo/_next/static/chunks/2nj4fc1-_rvq4.css","style"]
+7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"page-main flex min-h-screen flex-col","children":[["$","header",null,{"className":"app-header","children":["$","div",null,{"className":"app-header-inner","children":[["$","$Lf",null,{"href":"/","className":"brand","aria-label":"Cap VEFA, accueil","children":[["$","span",null,{"className":"brand-mark","aria-hidden":"true","children":"+"}],"Cap VEFA"]}],["$","$L11",null,{"children":["$","$Lf",null,{"href":"/auth/register","className":"header-link","children":"Créer mon compte"}]}]]}]}],["$","main",null,{"className":"page-container flex-1 justify-center","children":["$","div",null,{"className":"grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]","children":[["$","section",null,{"className":"max-w-xl","children":[["$","h1",null,{"className":"page-title text-[clamp(2rem,4vw,3rem)]","children":"Reprends le pilotage de ton projet VEFA."}],["$","p",null,{"className":"lede mt-4","children":"Retrouve tes étapes, tes tâches à faire et tous tes documents dans ton espace personnel. Dans cette démo, un dossier d'exemple t'attend."}],["$","div",null,{"className":"mt-8 hidden max-w-md sm:block","aria-hidden":"true","children":["$","div",null,{"className":"cotes","style":{"--cote-count":5},"children":[["$","div","Crédit",{"className":"cote cote-completed","children":[["$","span",null,{"className":"cote-tick"}],["$","span",null,{"className":"cote-index","children":"01"}],["$","span",null,{"className":"cote-title","children":"Crédit"}]]}],["$","div","Notaire",{"className":"cote cote-current","children":[["$","span",null,{"className":"cote-tick"}],["$","span",null,{"className":"cote-index","children":"02"}],["$","span",null,{"className":"cote-title","children":"Notaire"}]]}],["$","div","Chantier",{"className":"cote ","children":[["$","span",null,{"className":"cote-tick"}],["$","span",null,{"className":"cote-index","children":"03"}],["$","span",null,{"className":"cote-title","children":"Chantier"}]]}],["$","div","Clés",{"className":"cote ","children":[["$","span",null,{"className":"cote-tick"}],["$","span",null,{"className":"cote-index","children":"04"}],["$","span",null,{"className":"cote-title","children":"Clés"}]]}],["$","div","Vie du bien",{"className":"cote ","children":[["$","span",null,{"className":"cote-tick"}],["$","span",null,{"className":"cote-index","children":"05"}],["$","span",null,{"className":"cote-title","children":"Vie du bien"}]]}]]}]}]]}],["$","div",null,{"className":"mx-auto w-full max-w-md","children":["$","$L12",null,{}]}]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"site-footer-inner","children":[["$","div",null,{"className":"site-footer-brand","children":[["$","$Lf",null,{"href":"/","className":"brand","aria-label":"Cap VEFA, accueil","children":["$L13","Cap VEFA"]}],"$L14"]}],"$L15"]}]}]]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$7"}}]]
+b:[["children",{"s":"signin","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"auth","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cap-vefa-demo/_next/static/chunks/2nj4fc1-_rvq4.css","precedence":"next"}],["$","script","script-0",{"src":"/cap-vefa-demo/_next/static/chunks/20k205h4pyqlk.js","async":true}]],["$","html",null,{"lang":"fr","children":["$","body",null,{"className":"pvw2IW_variable RNpGXW_variable font-sans antialiased","children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Connexion · Cap VEFA"}],["$","meta","1",{"name":"description","content":"Cap VEFA : ton parcours VEFA coté au juste, avec les tâches et les documents attendus au même endroit."}],["$","link","2",{"rel":"icon","href":"/cap-vefa-demo/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1e","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$7"}},"u":"$@20","b":"cY8cyuRaVN-YJ7563Z02y"}
+21:I[12568,["$2"],"OutletBoundary"]
+13:["$","span",null,{"className":"brand-mark","aria-hidden":"true","children":"+"}]
+14:["$","p",null,{"className":"site-footer-tagline","children":"Ton parcours VEFA, coté au juste."}]
+15:["$","div",null,{"className":"site-footer-meta","children":[["$","p",null,{"className":"site-footer-privacy","children":"Tes documents restent privés et rattachés à ton compte."}],["$","nav",null,{"className":"site-footer-nav","aria-label":"Liens de pied de page","children":[["$","$Lf","/",{"href":"/","children":"Accueil"}],["$","$Lf","/aide",{"href":"/aide","children":"Aide"}],["$","$Lf","/auth/signin",{"href":"/auth/signin","children":"Connexion / inscription"}],["$","$Lf","/auth/register",{"href":"/auth/register","children":"Créer mon compte"}]]}]]}]
+16:["$","script","script-0",{"src":"/cap-vefa-demo/_next/static/chunks/0ahxdt7y7fp4r.js","async":true}]
+17:["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+7:300
+22:null
+20:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+1f:"$undefined"
+18:"$undefined"

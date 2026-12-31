@@ -1,0 +1,10 @@
+:HL["/cap-vefa-demo/_next/static/chunks/2nj4fc1-_rvq4.css","style"]
+:HL["/cap-vefa-demo/_next/static/media/af77a86cf1e51fa0-s.p.22iyan98j1_2e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cap-vefa-demo/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:[["children",{"s":"__PAGE__","h":160}]]
+5:[["children",{"s":{"n":"documentId","t":"d","k":"horizon-doc-1","s":[]},"h":131168,"c":"$Q6"}]]
+4:[["children",{"s":"documents","h":262240,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"projectId","t":"d","k":"residence-horizon","s":["nouveau"]},"h":393312,"c":"$Q4"}]]
+2:[["children",{"s":"projets","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"espace","h":262240,"c":"$Q2"}]]
+0:{"b":"cY8cyuRaVN-YJ7563Z02y","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
